@@ -1,0 +1,8 @@
+*.o
+*.out
+tcp/tcp_server
+tcp/tcp_client
+udp/udp_server
+udp/udp_client
+*.log
+.DS_Store
